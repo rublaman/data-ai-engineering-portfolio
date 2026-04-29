@@ -216,3 +216,37 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+!.terraform.lock.hcl
+
+# Data and local artifacts
+data/raw/
+data/interim/
+data/processed/
+artifacts/
+models/
+*.parquet
+*.avro
+*.orc
+*.db
+*.sqlite
+
+# Docker and local services
+docker-compose.override.yml
+
+# OS and editors
+.DS_Store
+Thumbs.db
+.idea/
